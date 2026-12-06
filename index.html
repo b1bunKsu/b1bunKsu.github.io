@@ -51,6 +51,58 @@
             <p class="portal-kicker">WELCOME TO MY WEBSITE</p>
             <h1>びぶのホームページ</h1>
             <p>ようこそ！ 自作ゲームや趣味の活動を紹介する個人サイトです。</p>
+            <!-- シェアボタン -->
+            <div class="share-buttons">
+
+                <button type="button" class="share-button" id="share-native">
+
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+
+                        <circle cx="18" cy="5" r="3" />
+                        <circle cx="6" cy="12" r="3" />
+                        <circle cx="18" cy="19" r="3" />
+                        <path d="M8.7 10.5L15.3 6.5" />
+                        <path d="M8.7 13.5L15.3 17.5" />
+
+                    </svg>
+
+                    シェアする
+
+                </button>
+
+                <button type="button" class="share-button" id="share-x">
+
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+
+                        <path
+                            d="M18.9 2H22L15.2 9.8L23.2 22H16.9L11.9 14.4L5.3 22H2.2L10.5 12.5L2.8 2H9.3L13.8 8.9L18.9 2ZM17.8 20H19.5L8.3 3.9H6.5L17.8 20Z" />
+
+                    </svg>
+
+                    Xでシェア
+
+                </button>
+
+                <button type="button" class="share-button" id="share-copy">
+
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+
+                        <path d="M10 13a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2" />
+                        <path d="M14 11a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2" />
+
+                    </svg>
+
+                    <span id="share-copy-label">
+                        URLをコピー
+                    </span>
+
+                </button>
+
+            </div>
+
+            <p id="share-status" class="share-status" aria-live="polite"></p>
         </section>
         <section class="portal-section" id="works">
             <p class="portal-kicker">WORKS</p>
@@ -198,8 +250,16 @@
         </section>
     </main>
     <footer class="portal-footer">
-        <div class="footer-links"><a href="https://x.com/b1bunKsu" target="_blank" rel="noopener noreferrer">X
-                (Twitter)</a><a href="#works">制作物</a><a href="#top">ページ上部へ</a></div>
+        <div class="footer-links">
+            <a href="https://x.com/b1bunKsu" target="_blank" rel="noopener noreferrer">X
+                (Twitter)</a>
+            <a href="#works">制作物</a>
+            <a href="#top">ページ上部へ</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeEwjjR3h7BSB4LgY8_Hqml4LtwEjemRiW5EhSLgvFG8ReROg/viewform"
+                target="_blank" rel="noopener noreferrer">
+                お問い合わせ
+            </a>
+        </div>
 
         <!-- アクセスカウンター -->
 
@@ -233,6 +293,7 @@
     <script src="/js/youtube.js" defer></script>
     <script src="/js/news.js" defer></script>
     <script src="/js/counter.js" defer></script>
+    <script src="/js/share.js" defer></script>
 </body>
 
 </html>

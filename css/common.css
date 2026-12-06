@@ -450,3 +450,97 @@ a:focus-visible {
     }
 
 }
+
+/* =========================================================
+   シェアボタン
+   ========================================================= */
+
+.share-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 10px;
+    margin-top: 24px;
+}
+
+.share-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+    padding: 12px 18px;
+
+    background: #203e2d;
+    color: #e5f5eb;
+
+    border: 1px solid #507b60;
+    border-radius: 7px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s,
+        border-color 0.15s;
+}
+
+.share-button svg {
+    width: 18px;
+    height: 18px;
+
+    flex-shrink: 0;
+}
+
+.share-button:hover {
+    background: #355c43;
+    border-color: #8fdfae;
+}
+
+.share-button:active {
+    background: #294b38;
+}
+
+.share-button:focus-visible {
+    outline: 2px solid #8fdfae;
+    outline-offset: 3px;
+}
+
+.share-button.copied {
+    background: #355c43;
+    border-color: #8fdfae;
+    color: #8fdfae;
+}
+
+.share-status {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 600px) {
+
+    .share-buttons {
+        gap: 8px;
+    }
+
+    .share-button {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .share-button svg {
+        width: 16px;
+        height: 16px;
+    }
+
+}
