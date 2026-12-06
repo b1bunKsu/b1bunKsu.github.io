@@ -1,5 +1,5 @@
 const YOUTUBE_API =
-    "https://b1bun-youtube-api.XXXXXXXX.workers.dev/";
+    "https://b1bun-youtube-api.b1bunksu.workers.dev/";
 
 const YOUTUBE_CHANNEL =
     "https://www.youtube.com/@b1bunKsu";
