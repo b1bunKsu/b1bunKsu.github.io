@@ -1,0 +1,327 @@
+/* 公開ページ専用。ゲーム内のスタイルには干渉しない。 */
+
+html:has(body.portal-page) {
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background: #101c16;
+}
+
+body.portal-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+
+    background: #101c16;
+    color: #e5f5eb;
+
+    font-family: system-ui, sans-serif;
+    font-weight: 400;
+}
+
+/* =========================================================
+   共通レイアウト
+   ========================================================= */
+
+.portal-header,
+.portal-content,
+.portal-footer {
+    max-width: 1344px;
+    margin: auto;
+    padding-inline: 32px;
+}
+
+/* =========================================================
+   ヘッダー
+   ========================================================= */
+
+.portal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-block: 22px;
+}
+
+.portal-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.portal-brand small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: .16em;
+    color: #91b9a0;
+}
+
+.portal-mark {
+    width: 48px;
+    height: 48px;
+
+    object-fit: contain;
+    border-radius: 10px;
+
+    background: transparent;
+
+    flex-shrink: 0;
+    display: block;
+}
+
+.portal-header nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.portal-header a {
+    color: #b6d9c3;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.portal-header a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* =========================================================
+   ゲーム紹介・各セクション
+   ========================================================= */
+
+.portal-section {
+    margin-top: 48px;
+    scroll-margin-top: 20px;
+}
+
+.portal-section h1,
+.portal-section h2 {
+    margin: 6px 0 14px;
+    font-size: clamp(22px, 3vw, 32px);
+    color: #e5f5eb;
+}
+
+.portal-section p {
+    color: #b6cdbf;
+    line-height: 1.85;
+}
+
+.portal-section .portal-kicker {
+    color: #8fdfae;
+
+    font-size: 12px;
+    letter-spacing: .16em;
+    font-weight: 700;
+
+    margin: 0;
+}
+
+/* =========================================================
+   フッター
+   ========================================================= */
+
+.portal-footer {
+    margin-top: 48px;
+    padding-block: 24px;
+
+    text-align: center;
+    color: #789b85;
+
+    font-size: 11px;
+    letter-spacing: .15em;
+}
+
+/* =========================================================
+   フッターリンク
+   ========================================================= */
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+
+    margin-bottom: 16px;
+}
+
+.footer-links a {
+    color: #91b9a0;
+    font-size: 13px;
+
+    text-decoration: none;
+    letter-spacing: normal;
+
+    transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* =========================================================
+   スマートフォン対応
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .portal-header,
+    .portal-content,
+    .portal-footer {
+        padding-inline: 12px;
+    }
+
+    .portal-header {
+        flex-wrap: wrap;
+    }
+
+    .portal-brand {
+        font-size: 18px;
+    }
+
+
+
+    .portal-section {
+        margin-top: 32px;
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body.portal-page {
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.portal-header {
+    border-bottom: 1px solid #304b3b;
+}
+
+.site-mark {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background: #203e2d;
+    color: #8fdfae;
+    font-size: 26px;
+}
+
+a:focus-visible {
+    outline: 2px solid #8fdfae;
+    outline-offset: 4px;
+}
+
+.work-link {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    background: #203e2d;
+    border: 1px solid #507b60;
+    border-radius: 7px;
+    color: #e5f5eb;
+    text-decoration: none;
+    transition: background .2s;
+}
+
+.work-link:hover {
+    background: #355c43;
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
+/* =========================================================
+   SNS
+   ========================================================= */
+
+.sns-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    padding: 24px;
+}
+
+.sns-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.sns-account {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.sns-logo {
+    font-size: 36px;
+    color: var(--text);
+    flex-shrink: 0;
+}
+
+.sns-account h3 {
+    margin: 0 0 4px;
+    font-size: 20px;
+}
+
+.sns-id {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.sns-timeline {
+    width: 100%;
+
+    background: #101c16;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    overflow: hidden;
+}
+
+.sns-timeline iframe {
+    max-width: 100% !important;
+}
+
+/* =========================================================
+   SNS スマートフォン対応
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    .sns-card {
+        padding: 16px;
+    }
+
+    .sns-header {
+        flex-wrap: wrap;
+    }
+
+    .sns-header .portal-button {
+        width: 100%;
+    }
+}
