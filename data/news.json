@@ -1,0 +1,26 @@
+[
+    {
+        "id": 3,
+        "date": "2026-12-06",
+        "category": "WEBSITE",
+        "title": "個人ホームページを公開しました。",
+        "description": "制作したゲームやSNSなどの情報を掲載しています。",
+        "url": "/"
+    },
+    {
+        "id": 2,
+        "date": "2026-12-06",
+        "category": "RIKEI",
+        "title": "新形式「ビンゴクイズ」を追加しました。",
+        "description": "正しい選択肢を選んでビンゴを成立させる新しいクイズ形式です。",
+        "url": "/RikeiKentei/"
+    },
+    {
+        "id": 1,
+        "date": "2026-12-06",
+        "category": "NON_GENRE",
+        "title": "新形式「ビンゴクイズ」を追加しました。",
+        "description": "",
+        "url": "/QuizGame/"
+    }
+]

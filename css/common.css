@@ -325,3 +325,126 @@ a:focus-visible {
         width: 100%;
     }
 }
+
+/* =========================================================
+   アクセスカウンター
+   ========================================================= */
+
+.access-counter-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 12px;
+
+    margin: 24px auto;
+    padding: 20px 0;
+}
+
+
+/* =========================================================
+   カウンター見出し
+   ========================================================= */
+
+.access-counter-panel .counter-label {
+    margin: 0;
+
+    color: #91b9a0;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.2em;
+}
+
+
+/* =========================================================
+   数字表示領域
+   ========================================================= */
+
+.access-counter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 5px;
+}
+
+
+/* =========================================================
+   カウンターの各数字
+   ========================================================= */
+
+.counter-digit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 46px;
+
+    box-sizing: border-box;
+
+    background: linear-gradient(180deg,
+            #203e2d,
+            #101c16);
+
+    border: 1px solid #304b3b;
+    border-radius: 5px;
+
+    color: #8fdfae;
+
+    font-family: Consolas, monospace;
+    font-size: 28px;
+    font-weight: bold;
+
+    font-variant-numeric: tabular-nums;
+
+    box-shadow:
+        inset 0 2px 5px rgba(0, 0, 0, 0.3),
+        0 2px 4px rgba(0, 0, 0, 0.2);
+
+    text-shadow:
+        0 0 8px rgba(143, 223, 174, 0.3);
+
+    user-select: none;
+}
+
+
+/* =========================================================
+   メッセージ
+   ========================================================= */
+
+.access-counter-panel .counter-message {
+    margin: 0;
+
+    color: #b6cdbf;
+
+    font-size: 12px;
+    letter-spacing: 0.05em;
+}
+
+
+/* =========================================================
+   スマートフォン対応
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .access-counter-panel {
+        margin: 16px auto;
+        padding: 16px 0;
+    }
+
+    .access-counter {
+        gap: 4px;
+    }
+
+    .counter-digit {
+        width: 28px;
+        height: 40px;
+
+        font-size: 24px;
+    }
+
+}

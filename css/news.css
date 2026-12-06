@@ -1,0 +1,410 @@
+/* =========================================================
+   更新履歴 共通CSS
+   トップページ・更新履歴一覧ページ
+   ========================================================= */
+
+
+/* =========================================================
+   更新履歴一覧
+   ========================================================= */
+
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    margin-top: 24px;
+}
+
+
+/* =========================================================
+   更新履歴カード
+   ========================================================= */
+
+.news-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    padding: 20px;
+
+    background: #1a2e22;
+    border: 1px solid #304b3b;
+    border-radius: 10px;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.news-item:hover {
+    background: #203528;
+    border-color: #507b60;
+}
+
+
+/* =========================================================
+   日付・カテゴリー表示領域
+   ========================================================= */
+
+.news-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.news-date {
+    color: #91b9a0;
+
+    font-size: 13px;
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================================
+   カテゴリーラベル
+   ========================================================= */
+
+.news-category {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 4px 10px;
+
+    background: #304b3b;
+    color: #e5f5eb;
+
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* ホームページ */
+
+.news-category[data-category="WEBSITE"] {
+    background: #294b38;
+    color: #b6f5cc;
+}
+
+
+/* 理系検定 */
+
+.news-category[data-category="RIKEI"] {
+    background: #24543b;
+    color: #8fdfae;
+}
+
+
+/* ノンジャンル検定 */
+
+.news-category[data-category="NON_GENRE"] {
+    background: #263c59;
+    color: #a5c5ff;
+}
+
+
+/* YouTube */
+
+.news-category[data-category="YOUTUBE"] {
+    background: #542b2b;
+    color: #ffaaaa;
+}
+
+
+/* その他 */
+
+.news-category[data-category="OTHER"] {
+    background: #3d4541;
+    color: #d0d9d4;
+}
+
+
+/* =========================================================
+   NEWマーク
+   ========================================================= */
+
+.news-new {
+    color: #ffd166;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================================
+   更新タイトル
+   ========================================================= */
+
+.news-item .news-title {
+    margin: 0;
+
+    color: #e5f5eb;
+
+    font-size: 17px;
+    font-weight: bold;
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   詳細説明
+   ========================================================= */
+
+.news-item .news-description {
+    margin: 0;
+
+    color: #b6cdbf;
+
+    font-size: 14px;
+    line-height: 1.7;
+
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   関連ページへのリンク
+   ========================================================= */
+
+.news-link {
+    align-self: flex-start;
+
+    color: #8fdfae;
+
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.news-link:hover {
+    color: #c0ffda;
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   読み込み・エラー・該当なし表示
+   ========================================================= */
+
+.news-status {
+    padding: 20px 0;
+
+    color: #91b9a0;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   更新履歴下部のボタン
+   ========================================================= */
+
+.news-footer {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 24px;
+}
+
+
+/* =========================================================
+   更新履歴一覧ページ
+   ========================================================= */
+
+.news-page {
+    width: 100%;
+    max-width: 1344px;
+
+    margin: 0 auto;
+    padding: 48px 32px;
+
+    box-sizing: border-box;
+
+    color: #e5f5eb;
+}
+
+.news-page h1 {
+    margin: 8px 0 16px;
+
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.news-page-description {
+    color: #b6cdbf;
+    line-height: 1.7;
+}
+
+.news-page .news-list {
+    margin-top: 12px;
+}
+
+
+/* =========================================================
+   カテゴリーフィルター
+   ========================================================= */
+
+.news-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 32px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================================
+   カテゴリーフィルターボタン
+   ========================================================= */
+
+.news-filter-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 18px;
+
+    background: #1a2e22;
+    color: #b6cdbf;
+
+    border: 1px solid #304b3b;
+    border-radius: 7px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+
+/* ホバー時 */
+
+.news-filter-button:hover {
+    background: #294b38;
+    border-color: #507b60;
+    color: #ffffff;
+}
+
+
+/* 選択中 */
+
+.news-filter-button.active {
+    background: #355c43;
+    border-color: #8fdfae;
+    color: #ffffff;
+}
+
+
+/* 押下時 */
+
+.news-filter-button:active {
+    background: #203e2d;
+}
+
+
+/* キーボード操作時 */
+
+.news-filter-button:focus-visible {
+    outline: 2px solid #8fdfae;
+    outline-offset: 3px;
+}
+
+
+/* =========================================================
+   更新履歴の件数表示
+   ========================================================= */
+
+.news-count {
+    margin: 16px 0;
+
+    color: #91b9a0;
+
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* =========================================================
+   ホームページへ戻るボタン
+   ========================================================= */
+
+.news-page .portal-button,
+.portal-header .portal-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.home-icon {
+    width: 18px;
+    height: 18px;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================================
+   レスポンシブ対応：スマートフォン
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    /* ページ全体 */
+
+    .news-page {
+        padding: 24px 16px;
+    }
+
+    .news-page h1 {
+        font-size: 28px;
+    }
+
+
+    /* 更新履歴カード */
+
+    .news-item {
+        padding: 16px;
+    }
+
+    .news-meta {
+        gap: 8px;
+    }
+
+    .news-item .news-title {
+        font-size: 15px;
+    }
+
+    .news-item .news-description {
+        font-size: 13px;
+    }
+
+
+    /* カテゴリーフィルター */
+
+    .news-filter {
+        gap: 8px;
+        margin-top: 24px;
+    }
+
+    .news-filter-button {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+}

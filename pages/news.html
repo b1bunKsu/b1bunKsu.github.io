@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>更新履歴一覧 | びぶのホームページ</title>
+
+    <meta name="description" content="サイトや制作ゲームの更新履歴一覧です。">
+
+    <link rel="icon" type="image/png" href="/assets/images/common/favicon.png">
+
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/news.css">
+
+</head>
+
+<body class="portal-page" id="top">
+
+    <!-- ヘッダー -->
+
+    <header class="portal-header">
+
+        <a class="portal-brand" href="/">
+
+            <img class="portal-mark" src="/assets/images/common/favicon.png" alt="サイトロゴ">
+
+            <div>
+                <strong>びぶのホームページ</strong>
+            </div>
+
+        </a>
+
+        <nav aria-label="ページメニュー">
+
+            <a class="portal-button" href="/">
+
+                <svg class="home-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+
+                    <path d="M3 10L12 3L21 10" />
+                    <path d="M5 9V21H19V9" />
+                    <path d="M9 21V14H15V21" />
+
+                </svg>
+
+                ホームへ戻る
+
+            </a>
+
+        </nav>
+
+    </header>
+
+    <!-- メインコンテンツ -->
+
+    <main class="portal-content news-page">
+
+        <section class="portal-section">
+
+            <p class="portal-kicker">NEWS & UPDATES</p>
+
+            <h1>更新履歴一覧</h1>
+
+            <p class="news-page-description">
+                サイトやゲームのこれまでの更新情報です。
+            </p>
+
+            <!-- カテゴリーフィルター -->
+
+            <div class="news-filter" id="news-filter" aria-label="カテゴリーで絞り込む">
+
+                <button type="button" class="news-filter-button active" data-category="ALL" aria-pressed="true">
+                    すべて
+                </button>
+
+                <button type="button" class="news-filter-button" data-category="WEBSITE" aria-pressed="false">
+                    ホームページ
+                </button>
+
+                <button type="button" class="news-filter-button" data-category="RIKEI" aria-pressed="false">
+                    理系検定
+                </button>
+
+                <button type="button" class="news-filter-button" data-category="NON_GENRE" aria-pressed="false">
+                    ノンジャンル検定
+                </button>
+
+                <button type="button" class="news-filter-button" data-category="YOUTUBE" aria-pressed="false">
+                    YouTube
+                </button>
+
+                <button type="button" class="news-filter-button" data-category="OTHER" aria-pressed="false">
+                    その他
+                </button>
+
+            </div>
+
+            <!-- 件数表示 -->
+
+            <p id="news-count" class="news-count" aria-live="polite">
+            </p>
+
+            <!-- 更新履歴一覧 -->
+
+            <div id="news-list" class="news-list" data-limit="all" aria-live="polite">
+
+                <p class="news-status">
+                    更新履歴を読み込み中...
+                </p>
+
+            </div>
+
+            <!-- ホームへ戻る -->
+
+            <div class="news-footer">
+
+                <a class="portal-button" href="/">
+                    ← ホームページへ戻る
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+
+    <footer class="portal-footer">
+
+        <p>&copy; 2026 びぶ</p>
+
+    </footer>
+
+    <script src="/js/common.js" defer></script>
+    <script src="/js/news.js" defer></script>
+
+</body>
+
+</html>

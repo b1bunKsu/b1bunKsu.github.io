@@ -7,8 +7,9 @@
     <title>びぶのホームページ</title>
     <meta name="description" content="びぶの個人ホームページ。自作クイズゲームや趣味の活動を紹介します。">
     <link rel="icon" type="image/png" href="/assets/images/common/favicon.png">
-    <link rel="stylesheet" href="css/common.css">
-    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="/css/common.css">
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="/css/news.css">
 </head>
 
 <body class="portal-page" id="top">
@@ -46,13 +47,36 @@
                 </article>
             </div>
         </section>
+        <!-- =====================================================
+     更新履歴
+     ===================================================== -->
+
         <section class="portal-section" id="news">
-            <p class="portal-kicker">NEWS</p>
+
+            <p class="portal-kicker">NEWS & UPDATES</p>
+
             <h2>更新履歴</h2>
-            <dl class="news">
-                <dt>2026.12.06</dt>
-                <dd>ホームページ制作開始</dd>
-            </dl>
+
+            <p>サイトやゲームの最新情報をお知らせします。</p>
+
+            <!-- JSONから更新履歴を自動生成 -->
+            <div id="news-list" class="news-list" aria-live="polite">
+
+                <p class="news-status">
+                    更新履歴を読み込み中...
+                </p>
+
+            </div>
+
+            <!-- 更新履歴一覧ページへのリンク -->
+            <div class="news-footer">
+
+                <a class="portal-button" href="/pages/news.html">
+                    すべての更新履歴を見る →
+                </a>
+
+            </div>
+
         </section>
         <section class="portal-section" id="profile">
             <p class="portal-kicker">ABOUT ME</p>
@@ -155,12 +179,39 @@
     <footer class="portal-footer">
         <div class="footer-links"><a href="https://x.com/b1bunKsu" target="_blank" rel="noopener noreferrer">X
                 (Twitter)</a><a href="#works">制作物</a><a href="#top">ページ上部へ</a></div>
+
+        <!-- アクセスカウンター -->
+
+        <div class="access-counter-panel">
+
+            <p class="counter-label">
+                TOTAL ACCESS
+            </p>
+
+            <div id="access-counter" class="access-counter" role="group" aria-live="polite" aria-label="アクセス数を読み込み中">
+
+                <span class="counter-digit">-</span>
+                <span class="counter-digit">-</span>
+                <span class="counter-digit">-</span>
+                <span class="counter-digit">-</span>
+                <span class="counter-digit">-</span>
+                <span class="counter-digit">-</span>
+
+            </div>
+
+            <p class="counter-message">
+                ご訪問ありがとうございます！
+            </p>
+
+        </div>
         <p>© 2026 b1bunKsu All Rights Reserved.</p>
     </footer>
 
     <script async src="https://platform.twitter.com/widgets.js" charset="utf-8">
     </script>
     <script src="/js/youtube.js" defer></script>
+    <script src="/js/news.js" defer></script>
+    <script src="/js/counter.js" defer></script>
 </body>
 
 </html>
