@@ -296,7 +296,7 @@
                         link.href = url.href;
 
                         link.textContent =
-                            "関連ページを見る →";
+                            "関連ページを見る";
 
                         article.append(link);
 
