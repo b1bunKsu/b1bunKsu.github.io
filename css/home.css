@@ -34,13 +34,251 @@
 }
 
 
-.hero { padding: clamp(24px,5vw,64px); background: linear-gradient(125deg,#1a2e22,#101c16); border:1px solid #304b3b; border-radius:12px; }
-.hero h1 { font-size:clamp(28px,5vw,48px); }
-.works { grid-template-columns:repeat(2,minmax(0,1fr)); }
-.works article { display:flex; flex-direction:column; gap:12px; }
-.works h3 { font-size:24px; margin:0; }
-.works p { flex:1; }
-.news { display:grid; grid-template-columns: minmax(100px,150px) 1fr; gap:0; margin:0; }
-.news dt,.news dd { margin:0; padding:14px 0; border-bottom:1px solid #304b3b; }
-.news dt { color:#91b9a0; font-size:14px; }
-@media(max-width:700px){ .works { grid-template-columns:1fr; } }
+.hero {
+    padding: clamp(24px, 5vw, 64px);
+    background: linear-gradient(125deg, #1a2e22, #101c16);
+    border: 1px solid #304b3b;
+    border-radius: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(28px, 5vw, 48px);
+}
+
+.works {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.works article {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.works h3 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.works p {
+    flex: 1;
+}
+
+.news {
+    display: grid;
+    grid-template-columns: minmax(100px, 150px) 1fr;
+    gap: 0;
+    margin: 0;
+}
+
+.news dt,
+.news dd {
+    margin: 0;
+    padding: 14px 0;
+    border-bottom: 1px solid #304b3b;
+}
+
+.news dt {
+    color: #91b9a0;
+    font-size: 14px;
+}
+
+@media(max-width:700px) {
+    .works {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================================
+   YouTube
+   ========================================================= */
+
+.sns-card+.sns-card {
+    margin-top: 16px;
+}
+
+.youtube-logo {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    display: block;
+}
+
+.youtube-card .sns-header {
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   YouTube 最新動画
+   ========================================================= */
+
+.youtube-latest {
+    margin-top: 24px;
+    padding-top: 24px;
+    border-top: 1px solid #304b3b;
+}
+
+.youtube-latest h3 {
+    margin: 6px 0 20px;
+    font-size: 20px;
+}
+
+/* 動画一覧 */
+
+.youtube-video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.youtube-video-card {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* 動画表示領域 */
+
+.youtube-player {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+
+    background: #101c16;
+    border-radius: 8px;
+}
+
+/* サムネイル */
+
+.youtube-thumbnail {
+    position: relative;
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 0;
+    border: none;
+
+    background: #101c16;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.youtube-thumbnail img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.25s ease,
+        filter 0.25s ease;
+}
+
+.youtube-thumbnail:hover img {
+    transform: scale(1.04);
+    filter: brightness(0.8);
+}
+
+/* 再生ボタン */
+
+.youtube-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 56px;
+    height: 40px;
+
+    border-radius: 12px;
+    background: #ff0000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.youtube-play::after {
+    content: "";
+
+    width: 0;
+    height: 0;
+
+    margin-left: 4px;
+
+    border-top: 9px solid transparent;
+    border-bottom: 9px solid transparent;
+    border-left: 15px solid #ffffff;
+}
+
+/* YouTubeプレイヤー */
+
+.youtube-player iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* 動画タイトル */
+
+.youtube-video-title {
+    color: #e5f5eb;
+    font-size: 15px;
+    font-weight: bold;
+    line-height: 1.6;
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+}
+
+.youtube-video-title:hover {
+    color: #8fdfae;
+    text-decoration: underline;
+}
+
+/* 投稿日 */
+
+.youtube-video-date {
+    color: #91b9a0;
+    font-size: 12px;
+}
+
+/* 読み込み・エラー表示 */
+
+.youtube-status {
+    grid-column: 1 / -1;
+    color: #91b9a0;
+    font-size: 14px;
+    padding: 16px 0;
+}
+
+.youtube-status a {
+    color: #8fdfae;
+}
+
+/* タブレット */
+
+@media (max-width: 900px) {
+
+    .youtube-video-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* スマートフォン */
+
+@media (max-width: 600px) {
+
+    .youtube-video-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
