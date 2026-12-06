@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap');
+
 /* 公開ページ専用。ゲーム内のスタイルには干渉しない。 */
 
 html:has(body.portal-page) {
@@ -16,7 +18,7 @@ body.portal-page {
     background: #101c16;
     color: #e5f5eb;
 
-    font-family: system-ui, sans-serif;
+    font-family: "Noto Sans JP", sans-serif;
     font-weight: 400;
 }
 
