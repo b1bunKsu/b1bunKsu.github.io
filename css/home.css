@@ -561,3 +561,145 @@
     }
 
 }
+
+/* =========================================================
+   クイズ問題募集
+   ========================================================= */
+
+.submission-card {
+    padding: 28px;
+    margin-top: 20px;
+
+    background: #1a2e22;
+    border: 1px solid #304b3b;
+    border-radius: 12px;
+}
+
+.submission-heading {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.submission-heading h3 {
+    margin: 0 0 10px;
+
+    font-size: 24px;
+    color: #e5f5eb;
+}
+
+.submission-heading p {
+    margin: 0;
+
+    color: #b6cdbf;
+    line-height: 1.8;
+}
+
+.submission-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 72px;
+    height: 72px;
+    flex-shrink: 0;
+
+    background: #294b38;
+    border-radius: 12px;
+
+    color: #8fdfae;
+}
+
+.submission-icon svg {
+    width: 38px;
+    height: 38px;
+}
+
+.submission-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 12px 24px;
+
+    margin: 24px 0;
+    padding: 20px 0;
+
+    list-style: none;
+
+    border-top: 1px solid #304b3b;
+    border-bottom: 1px solid #304b3b;
+}
+
+.submission-features li {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: #e5f5eb;
+    font-size: 15px;
+}
+
+.submission-features li::before {
+    content: "✓";
+
+    color: #8fdfae;
+    font-weight: bold;
+}
+
+.submission-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48px;
+    padding: 12px 28px;
+
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.submission-note {
+    margin: 12px 0 0;
+
+    font-size: 12px;
+    color: #91b9a0;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 600px) {
+
+    .submission-card {
+        padding: 18px;
+    }
+
+    .submission-heading {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .submission-heading h3 {
+        font-size: 19px;
+    }
+
+    .submission-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .submission-icon svg {
+        width: 26px;
+        height: 26px;
+    }
+
+    .submission-features {
+        grid-template-columns: 1fr;
+    }
+
+    .submission-button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
