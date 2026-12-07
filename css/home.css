@@ -647,16 +647,46 @@
     font-weight: bold;
 }
 
-.submission-button {
+.submission-card .submission-button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
 
+    gap: 10px;
+    padding: 14px 24px;
     min-height: 48px;
-    padding: 12px 28px;
+
+    background: #294b38;
+    color: #8fdfae;
+
+    border: 1px solid #8fdfae;
+    border-radius: 8px;
 
     font-size: 16px;
     font-weight: bold;
+    text-decoration: none;
+
+    box-sizing: border-box;
+    cursor: pointer;
+
+    transition:
+        background 0.15s ease,
+        color 0.15s ease,
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+.submission-card .submission-button:hover {
+    background: #355c43;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 0 12px rgba(143, 223, 174, 0.2);
+}
+
+.submission-card .submission-button:active {
+    background: #203e2d;
+    transform: translateY(0);
+    box-shadow: none;
 }
 
 .submission-note {

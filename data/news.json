@@ -1,5 +1,13 @@
 [
     {
+        "id": 4,
+        "date": "2026-12-07",
+        "category": "WEBSITE",
+        "title": "問題の公募を開始しました。",
+        "description": "皆さんからご投稿いただいた問題をゲーム内で出題します！",
+        "url": "/"
+    },
+    {
         "id": 3,
         "date": "2026-12-06",
         "category": "WEBSITE",
